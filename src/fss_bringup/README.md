@@ -16,4 +16,4 @@ ros2 launch fss_bringup sim_px4_drone_lidar_multi.launch.py \
 
 Both launches use the FastSwarmSim coordinated clock by default. Set `use_fss_sim_time:=false` to disable lock-step time coordination, `sensing_enable:=false` to omit local LiDAR in the multi-drone launch, or `enable_sensing:=false` in the single-drone launch. Use `rviz_enable:=false` for multi-drone runs or `enable_rviz:=false` for single-drone runs to launch without RViz.
 
-The multi-drone launch assigns the namespaces `uav1`, `uav2`, and so on. It accepts `drones_per_row`, `startup_batch_size`, and `startup_batch_delay_ms` to control formation layout and staged startup.
+The multi-drone launch assigns the namespaces `uav0`, `uav1`, and so on. It accepts `drones_per_row`, `startup_batch_size`, and `startup_batch_delay_ms` to control formation layout and staged startup.

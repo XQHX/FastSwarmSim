@@ -15,12 +15,12 @@ launch:
   # 逐架无人机配置
   # position 按东、北、上填写，单位 m
   vehicles:
-    - namespace: uav1
+    - namespace: uav0
       position: [0.0, 0.0, 0.0]
       yaw_deg: 0.0
       color: red
     # num_drones 改为 2 后，可取消下面的注释指定第二架的配置
-    # - namespace: uav2
+    # - namespace: uav1
     #   position: [3.0, 0.0, 0.0]
     #   yaw_deg: 90.0
     #   color: blue
